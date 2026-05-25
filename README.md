@@ -46,6 +46,10 @@ src/
   rssh_pc2.cpp                Original Windows PC2 tray app
 ```
 
+## Screen Shots
+
+<img width="760" height="686" alt="Screenshot 2026-05-25 151857" src="https://github.com/user-attachments/assets/4b1e339d-799d-436b-820a-c310df1f45ce" />
+
 ## Build
 
 Prerequisites:
