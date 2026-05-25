@@ -1,0 +1,38 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amir's File Portal</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#f5f7fb; --ink:#172033; --muted:#667085; --line:#d7deea; --accent:#1463ff; --panel:#ffffff; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#111827; --ink:#f8fafc; --muted:#aab4c4; --line:#2d3748; --panel:#172033; --accent:#79a7ff; } }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; font-family: Segoe UI, Inter, Arial, sans-serif; background:var(--bg); color:var(--ink); display:grid; place-items:center; padding:32px; }
+    main { width:min(760px, 100%); background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:36px; box-shadow:0 18px 60px rgba(17,24,39,.12); }
+    h1 { margin:0 0 10px; font-size:clamp(30px, 5vw, 54px); line-height:1; letter-spacing:0; }
+    p { margin:0; color:var(--muted); font-size:17px; line-height:1.6; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+    a { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 18px; border-radius:6px; border:1px solid var(--line); color:var(--ink); text-decoration:none; font-weight:650; }
+    a.primary { background:var(--accent); border-color:var(--accent); color:white; }
+    .meta { margin-top:28px; padding-top:20px; border-top:1px solid var(--line); display:grid; gap:8px; font-size:14px; color:var(--muted); }
+    code { font-family: Consolas, monospace; color:var(--ink); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Amir's File Portal</h1>
+    <p>Private file sharing gateway. Access is managed through the secure file portal; public downloads are available only through explicit share links.</p>
+    <div class="actions">
+      <a class="primary" href="https://PC2_PUBLIC_IP_OR_HOST:9443/login">Open File Portal</a>
+      <a href="https://PC2_PUBLIC_IP_OR_HOST:9443/">Browse Portal</a>
+    </div>
+    <div class="meta">
+      <div>Service: <code>FileBrowser</code></div>
+      <div>Files: <code>/srv/files</code></div>
+      <div>Portal: <code>https://PC2_PUBLIC_IP_OR_HOST:9443/</code></div>
+    </div>
+  </main>
+</body>
+</html>
+
