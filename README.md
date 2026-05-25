@@ -48,7 +48,7 @@ src/
 
 ## Screen Shots
 
-<img width="760" height="686" alt="Screenshot 2026-05-25 151857" src="https://github.com/user-attachments/assets/4b1e339d-799d-436b-820a-c310df1f45ce" />
+<img width="760" height="686" alt="597637697-4b1e339d-799d-436b-820a-c310df1f45ce" src="https://github.com/user-attachments/assets/89785595-5782-4af8-8ea6-2a4a2ac909be" />
 
 ## Build
 
